@@ -1,0 +1,20 @@
+START TRANSACTION;
+
+UPDATE Employee
+SET Salary = 90000
+WHERE Employee_ID = 2;
+
+ROLLBACK;
+
+SELECT * FROM Employee
+WHERE Employee_ID = 2;
+START TRANSACTION;
+
+UPDATE Employee
+SET Salary = 90000
+WHERE Employee_ID = 2;
+
+ROLLBACK;
+
+SELECT * FROM Employee
+WHERE Employee_ID = 2;
